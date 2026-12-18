@@ -1,5 +1,8 @@
 <?php
 try {
+    echo "oh, you do not allow delete old history.";
+    die();
+
     $tpl = $PAGE->start();
     $USER->start($tpl);
     $bbs = new bbs($USER);

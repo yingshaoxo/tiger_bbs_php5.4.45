@@ -319,3 +319,14 @@ VALUES (
 NULL , '0', '畅所欲言', '1713848028', '0'
 );
 
+INSERT INTO `hu60`.`hu60_bbs_forum_meta` (
+`id` ,
+`parent_id` ,
+`name` ,
+`mtime` ,
+`notopic`
+)
+VALUES (
+NULL , '0', '虚假广告与诈骗分区', '1713848028', '0'
+);
+

@@ -28,6 +28,7 @@ define('QQWRY_IP_DB_PATH', ROOT_DIR . '/db/qqwry.dat');
  * 可以填mysql或sqlite
  */
 define('DB_TYPE', 'mysql');
+//define('DB_TYPE', 'sqlite');
 
 
 /**

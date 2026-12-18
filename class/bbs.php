@@ -12,7 +12,7 @@ class bbs
      * 用户对象
      */
     protected $user;
-    protected $db;
+    //protected $db;
 
     /**
      * 初始化

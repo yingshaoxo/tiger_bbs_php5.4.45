@@ -50,7 +50,7 @@ date_default_timezone_set('asia/shanghai');
  * 单位：秒
  * 2592000秒是30天
  */
-define('DEFAULT_LOGIN_TIMEOUT', 2592000);
+define('DEFAULT_LOGIN_TIMEOUT', 8592000);
 
 
 /*页面默认设置*/
@@ -92,7 +92,8 @@ define('COOKIE_PATH', '/');
 /**
  * cookie作用域名
  */
-define('COOKIE_DOMAIN', $_SERVER['HTTP_HOST']);
+/*define('COOKIE_DOMAIN', $_SERVER['HTTP_HOST']);*/
+define('COOKIE_DOMAIN', '');
 /**
  * Cookie前缀
  */
